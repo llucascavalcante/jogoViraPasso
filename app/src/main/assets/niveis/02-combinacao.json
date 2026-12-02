@@ -1,0 +1,321 @@
+{
+ "nome": "Combinação",
+ "exigeDoAnterior": 3,
+ "labirintos": [
+  {
+   "id": "n2-01",
+   "nome": "Primeiro uma, depois outra",
+   "ensina": "porta + giro",
+   "inicio": "a",
+   "nos": [
+    {
+     "id": "a",
+     "face": 0,
+     "x": 0,
+     "y": 4
+    },
+    {
+     "id": "p",
+     "face": 0,
+     "x": 2,
+     "y": 4
+    },
+    {
+     "id": "g",
+     "face": 0,
+     "x": 2,
+     "y": 2,
+     "tipo": "giro"
+    },
+    {
+     "id": "q",
+     "face": 0,
+     "x": 4,
+     "y": 2
+    },
+    {
+     "id": "s",
+     "face": 0,
+     "x": 4,
+     "y": 0,
+     "tipo": "saida"
+    },
+    {
+     "id": "d",
+     "face": 0,
+     "x": 2,
+     "y": 0
+    }
+   ],
+   "passagens": [
+    {
+     "de": "a",
+     "para": "p",
+     "porta": 0
+    },
+    {
+     "de": "p",
+     "para": "g"
+    },
+    {
+     "de": "g",
+     "para": "q",
+     "porta": 3
+    },
+    {
+     "de": "q",
+     "para": "s"
+    },
+    {
+     "de": "g",
+     "para": "d",
+     "porta": 0
+    }
+   ]
+  },
+  {
+   "id": "n2-02",
+   "nome": "A volta que atravessa",
+   "ensina": "giro + virar",
+   "inicio": "a",
+   "nos": [
+    {
+     "id": "a",
+     "face": 0,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "g",
+     "face": 0,
+     "x": 2,
+     "y": 0,
+     "tipo": "giro"
+    },
+    {
+     "id": "d",
+     "face": 0,
+     "x": 4,
+     "y": 0
+    },
+    {
+     "id": "v",
+     "face": 0,
+     "x": 2,
+     "y": 2,
+     "tipo": "virar",
+     "par": "w"
+    },
+    {
+     "id": "e",
+     "face": 0,
+     "x": 0,
+     "y": 4
+    },
+    {
+     "id": "w",
+     "face": 1,
+     "x": 2,
+     "y": 2,
+     "tipo": "virar",
+     "par": "v"
+    },
+    {
+     "id": "s",
+     "face": 1,
+     "x": 4,
+     "y": 2,
+     "tipo": "saida"
+    }
+   ],
+   "passagens": [
+    {
+     "de": "a",
+     "para": "g"
+    },
+    {
+     "de": "g",
+     "para": "d"
+    },
+    {
+     "de": "g",
+     "para": "v",
+     "porta": 3
+    },
+    {
+     "de": "a",
+     "para": "e"
+    },
+    {
+     "de": "w",
+     "para": "s",
+     "porta": 3
+    }
+   ]
+  },
+  {
+   "id": "n2-03",
+   "nome": "Duas voltas",
+   "ensina": "porta + dois giros",
+   "inicio": "a",
+   "nos": [
+    {
+     "id": "a",
+     "face": 0,
+     "x": 0,
+     "y": 2
+    },
+    {
+     "id": "g1",
+     "face": 0,
+     "x": 2,
+     "y": 2,
+     "tipo": "giro"
+    },
+    {
+     "id": "g2",
+     "face": 0,
+     "x": 4,
+     "y": 2,
+     "tipo": "giro"
+    },
+    {
+     "id": "s",
+     "face": 0,
+     "x": 4,
+     "y": 4,
+     "tipo": "saida"
+    },
+    {
+     "id": "d",
+     "face": 0,
+     "x": 4,
+     "y": 0
+    },
+    {
+     "id": "e",
+     "face": 0,
+     "x": 0,
+     "y": 4
+    }
+   ],
+   "passagens": [
+    {
+     "de": "a",
+     "para": "g1"
+    },
+    {
+     "de": "a",
+     "para": "e"
+    },
+    {
+     "de": "g1",
+     "para": "g2",
+     "porta": 3
+    },
+    {
+     "de": "g2",
+     "para": "s",
+     "porta": 2
+    },
+    {
+     "de": "g2",
+     "para": "d",
+     "porta": 1
+    }
+   ]
+  },
+  {
+   "id": "n2-04",
+   "nome": "Os três juntos",
+   "ensina": "porta + giro + virar",
+   "inicio": "a",
+   "nos": [
+    {
+     "id": "a",
+     "face": 0,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "g",
+     "face": 0,
+     "x": 2,
+     "y": 0,
+     "tipo": "giro"
+    },
+    {
+     "id": "d",
+     "face": 0,
+     "x": 4,
+     "y": 0
+    },
+    {
+     "id": "v",
+     "face": 0,
+     "x": 2,
+     "y": 2,
+     "tipo": "virar",
+     "par": "w"
+    },
+    {
+     "id": "w",
+     "face": 1,
+     "x": 2,
+     "y": 2,
+     "tipo": "virar",
+     "par": "v"
+    },
+    {
+     "id": "h",
+     "face": 1,
+     "x": 0,
+     "y": 2,
+     "tipo": "giro"
+    },
+    {
+     "id": "x",
+     "face": 1,
+     "x": 4,
+     "y": 2
+    },
+    {
+     "id": "s",
+     "face": 1,
+     "x": 0,
+     "y": 4,
+     "tipo": "saida"
+    }
+   ],
+   "passagens": [
+    {
+     "de": "a",
+     "para": "g"
+    },
+    {
+     "de": "g",
+     "para": "d"
+    },
+    {
+     "de": "g",
+     "para": "v",
+     "porta": 3
+    },
+    {
+     "de": "w",
+     "para": "h"
+    },
+    {
+     "de": "w",
+     "para": "x",
+     "porta": 0
+    },
+    {
+     "de": "h",
+     "para": "s",
+     "porta": 2
+    }
+   ]
+  }
+ ]
+}

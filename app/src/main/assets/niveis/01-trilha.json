@@ -1,0 +1,242 @@
+{
+ "nome": "Trilha",
+ "exigeDoAnterior": 0,
+ "labirintos": [
+  {
+   "id": "n1-01",
+   "nome": "Primeiros passos",
+   "ensina": "percurso",
+   "inicio": "a",
+   "nos": [
+    {
+     "id": "a",
+     "face": 0,
+     "x": 0,
+     "y": 2
+    },
+    {
+     "id": "b",
+     "face": 0,
+     "x": 2,
+     "y": 2
+    },
+    {
+     "id": "c",
+     "face": 0,
+     "x": 2,
+     "y": 0
+    },
+    {
+     "id": "d",
+     "face": 0,
+     "x": 2,
+     "y": 4
+    },
+    {
+     "id": "s",
+     "face": 0,
+     "x": 4,
+     "y": 0,
+     "tipo": "saida"
+    }
+   ],
+   "passagens": [
+    {
+     "de": "a",
+     "para": "b"
+    },
+    {
+     "de": "b",
+     "para": "c"
+    },
+    {
+     "de": "c",
+     "para": "s"
+    },
+    {
+     "de": "b",
+     "para": "d"
+    }
+   ]
+  },
+  {
+   "id": "n1-02",
+   "nome": "A porta",
+   "ensina": "porta bloqueada",
+   "inicio": "a",
+   "nos": [
+    {
+     "id": "a",
+     "face": 0,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "b",
+     "face": 0,
+     "x": 2,
+     "y": 0
+    },
+    {
+     "id": "s",
+     "face": 0,
+     "x": 4,
+     "y": 0,
+     "tipo": "saida"
+    },
+    {
+     "id": "c",
+     "face": 0,
+     "x": 0,
+     "y": 4
+    },
+    {
+     "id": "d",
+     "face": 0,
+     "x": 4,
+     "y": 4
+    }
+   ],
+   "passagens": [
+    {
+     "de": "a",
+     "para": "b"
+    },
+    {
+     "de": "b",
+     "para": "s",
+     "porta": 1
+    },
+    {
+     "de": "a",
+     "para": "c"
+    },
+    {
+     "de": "c",
+     "para": "d",
+     "porta": 0
+    },
+    {
+     "de": "d",
+     "para": "s"
+    }
+   ]
+  },
+  {
+   "id": "n1-03",
+   "nome": "Gira, gira",
+   "ensina": "giro",
+   "inicio": "a",
+   "nos": [
+    {
+     "id": "a",
+     "face": 0,
+     "x": 0,
+     "y": 2
+    },
+    {
+     "id": "g",
+     "face": 0,
+     "x": 2,
+     "y": 2,
+     "tipo": "giro"
+    },
+    {
+     "id": "d",
+     "face": 0,
+     "x": 2,
+     "y": 0
+    },
+    {
+     "id": "s",
+     "face": 0,
+     "x": 4,
+     "y": 2,
+     "tipo": "saida"
+    }
+   ],
+   "passagens": [
+    {
+     "de": "a",
+     "para": "g"
+    },
+    {
+     "de": "g",
+     "para": "d"
+    },
+    {
+     "de": "g",
+     "para": "s",
+     "porta": 3
+    }
+   ]
+  },
+  {
+   "id": "n1-04",
+   "nome": "Do outro lado",
+   "ensina": "virar a face",
+   "inicio": "a",
+   "nos": [
+    {
+     "id": "a",
+     "face": 0,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "v",
+     "face": 0,
+     "x": 2,
+     "y": 0,
+     "tipo": "virar",
+     "par": "w"
+    },
+    {
+     "id": "d",
+     "face": 0,
+     "x": 0,
+     "y": 4
+    },
+    {
+     "id": "e",
+     "face": 0,
+     "x": 4,
+     "y": 0
+    },
+    {
+     "id": "w",
+     "face": 1,
+     "x": 2,
+     "y": 0,
+     "tipo": "virar",
+     "par": "v"
+    },
+    {
+     "id": "s",
+     "face": 1,
+     "x": 2,
+     "y": 4,
+     "tipo": "saida"
+    }
+   ],
+   "passagens": [
+    {
+     "de": "a",
+     "para": "v"
+    },
+    {
+     "de": "a",
+     "para": "d"
+    },
+    {
+     "de": "v",
+     "para": "e"
+    },
+    {
+     "de": "w",
+     "para": "s"
+    }
+   ]
+  }
+ ]
+}
